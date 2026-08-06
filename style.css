@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    align-items: start;
+    justify-items: center;
+    gap: 0.75rem;
+    padding: 2rem;
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: #fff;
+    text-align: center;
+    background-color: #0f172a;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+body>* {
+    position: relative;
+    z-index: 1;
+}
+
+.bg-morning {
+    background-image: url("assets/morning_timer.png");
+}
+
+.bg-night {
+    background-image: url("assets/night_timer.png");
+}
+
+.bg-evening {
+    background-image: url("assets/evening_timer.png");
+}
+
+
+
+#app {
+    margin-top: 4rem;
+}
+
+#time {
+    font-size: clamp(3rem, 9vw, 6rem);
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    line-height: 1;
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+
+#date {
+    font-size: clamp(2rem, 2vw, 3rem);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+
+.pikachu {
+    position: fixed;
+    bottom: 30px;
+    left: -150px;
+    width: 120px;
+    z-index: 1000;
+    animation: run 12s linear infinite;
+}
+
+@keyframes run {
+    from {
+        left: -150px;
+    }
+
+    to {
+        left: 100vw;
+    }
+}

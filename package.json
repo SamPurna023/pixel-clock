@@ -1,0 +1,31 @@
+{
+  "name": "timer_app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+  "appId": "com.pikapika.digitalclock",
+  "productName": "Digital Clock",
+  "files": [
+    "**/*",
+    "!node_modules"
+  ],
+  "win": {
+    "target": "nsis",
+    "icon": "assets/pikapika.ico"
+  }
+  }
+  
+}
